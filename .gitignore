@@ -1,0 +1,45 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+
+# Node.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# ML artifacts (keep scripts, ignore large model files)
+backend/ml/artifacts/*.pkl
+backend/ml/artifacts/*.joblib
+
+# Storage
+backend/storage/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary test output
+*.log
+**/*.log

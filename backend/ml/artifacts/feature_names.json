@@ -1,0 +1,15 @@
+{
+  "engineered_features": [
+    "query_length",
+    "word_count",
+    "sentence_count",
+    "has_math",
+    "has_code",
+    "technical_density",
+    "avg_word_length",
+    "question_count",
+    "requires_retrieval",
+    "requires_tools",
+    "requires_reasoning"
+  ]
+}

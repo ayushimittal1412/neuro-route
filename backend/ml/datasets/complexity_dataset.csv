@@ -1,0 +1,94 @@
+query,task_type,requires_retrieval,requires_tools,requires_reasoning,complexity_label,query_length,word_count,sentence_count,has_math,has_code,technical_density,avg_word_length,question_count
+What is machine learning?,definition,False,False,False,LOW,25,4,1,0,0,0.0,5.5,1
+Define neural network.,definition,False,False,False,LOW,22,3,1,0,0,0.3333,6.67,0
+What is the capital of France?,factual,False,False,False,LOW,30,6,1,0,0,0.1667,4.17,1
+What does API stand for?,definition,False,False,False,LOW,24,5,1,0,0,0.2,4.0,1
+What is 15 plus 27?,arithmetic,False,True,False,LOW,19,5,1,0,0,0.0,3.0,1
+Translate hello to Spanish.,translation,False,False,False,LOW,27,4,1,0,0,0.0,6.0,0
+What is supervised learning?,definition,False,False,False,LOW,28,4,1,0,0,0.0,6.25,1
+What is a Python list?,definition,False,False,False,LOW,22,5,1,0,0,0.0,3.6,1
+What year was Python created?,factual,False,False,False,LOW,29,5,1,0,0,0.0,5.0,1
+What is RAM?,definition,False,False,False,LOW,12,3,1,0,0,0.0,3.33,1
+Summarize this sentence: AI is transforming industries.,summarization,False,False,False,LOW,55,7,1,0,0,0.1429,7.0,0
+What is 100 divided by 4?,arithmetic,False,True,False,LOW,25,6,1,0,0,0.0,3.33,1
+What does HTTP stand for?,definition,False,False,False,LOW,25,5,1,0,0,0.0,4.2,1
+What is the Pythagorean theorem?,definition,False,False,False,LOW,32,5,1,0,0,0.0,5.6,1
+What is a function in programming?,definition,False,False,False,LOW,34,6,1,0,1,0.0,4.83,1
+List three primary colors.,factual,False,False,False,LOW,26,4,1,0,0,0.0,5.75,0
+What is entropy in information theory?,definition,False,False,False,LOW,38,6,1,0,0,0.0,5.5,1
+What is the speed of light?,factual,False,False,False,LOW,27,6,1,0,0,0.0,3.67,1
+What is a database?,definition,False,False,False,LOW,19,4,1,0,0,0.25,4.0,1
+What is natural language processing?,definition,False,False,False,LOW,36,5,1,0,0,0.2,6.4,1
+Calculate 7 times 8.,arithmetic,False,True,False,LOW,20,4,1,1,0,0.0,4.25,0
+What is Docker?,definition,False,False,False,LOW,15,3,1,0,0,0.0,4.33,1
+What is a REST API?,definition,False,False,False,LOW,19,5,1,0,0,0.2,3.0,1
+What is gradient descent?,definition,False,False,False,LOW,25,4,1,0,0,0.25,5.5,1
+What is a tensor?,definition,False,False,False,LOW,17,4,1,0,0,0.25,3.5,1
+What is JSON?,definition,False,False,False,LOW,13,3,1,0,0,0.0,3.67,1
+What does CPU stand for?,definition,False,False,False,LOW,24,5,1,0,0,0.0,4.0,1
+What is recursion in programming?,definition,False,False,False,LOW,33,5,1,0,0,0.0,5.8,1
+What is the difference between AI and ML?,comparison,False,False,True,LOW,41,8,1,0,0,0.25,4.25,1
+What is an algorithm?,definition,False,False,False,LOW,21,4,1,0,0,0.25,4.5,1
+Explain how gradient descent works step by step.,explanation,False,False,True,MEDIUM,48,8,1,0,0,0.25,5.12,0
+Compare SQL and NoSQL databases and when to use each.,comparison,False,False,True,MEDIUM,53,10,1,0,0,0.1,4.4,0
+Summarize the key findings in my uploaded research paper.,document_qa,True,False,False,MEDIUM,57,9,1,0,0,0.0,5.44,0
+What are the trade-offs between microservices and monolithic architecture?,analysis,False,False,True,MEDIUM,74,9,1,1,0,0.1111,7.33,1
+Explain the bias-variance trade-off in machine learning.,explanation,False,False,True,MEDIUM,56,7,1,1,0,0.1429,7.14,0
+How does attention mechanism work in transformers?,explanation,False,False,True,MEDIUM,50,7,1,0,0,0.0,6.29,1
+What are the main causes of overfitting and how to prevent them?,explanation,False,False,True,MEDIUM,64,12,1,0,0,0.0833,4.42,1
+Explain how HTTPS works from client to server.,explanation,False,False,True,MEDIUM,46,8,1,0,0,0.125,4.88,0
+Compare Python and JavaScript for backend development.,comparison,False,False,True,MEDIUM,54,7,1,0,1,0.0,6.86,0
+Analyze the uploaded sales CSV and describe the top-selling product.,data_analysis,True,True,True,MEDIUM,68,10,1,1,0,0.0,5.9,0
+"What are the differences between supervised, unsupervised, and reinforcement learning?",comparison,False,False,True,MEDIUM,86,10,1,0,0,0.0,7.7,1
+Explain the CAP theorem and its implications.,explanation,False,False,True,MEDIUM,45,7,1,0,0,0.1429,5.57,0
+How does a convolutional neural network process images?,explanation,False,False,True,MEDIUM,55,8,1,0,0,0.25,6.0,1
+What is BERT and how does it differ from GPT?,comparison,False,False,True,MEDIUM,45,10,1,0,0,0.0,3.6,1
+Describe the MapReduce programming model.,explanation,False,False,True,MEDIUM,41,5,1,0,0,0.0,7.4,0
+What is the difference between process and thread in operating systems?,comparison,False,False,True,MEDIUM,71,11,1,0,0,0.1818,5.55,1
+Explain the SOLID principles in software design.,explanation,False,False,True,MEDIUM,48,7,1,0,0,0.1429,6.0,0
+What are the main differences between TCP and UDP?,comparison,False,False,True,MEDIUM,50,9,1,0,0,0.1111,4.67,1
+How do you implement a binary search tree?,explanation,False,False,True,MEDIUM,42,8,1,0,1,0.0,4.38,1
+Explain what a Python decorator is with examples.,explanation,False,True,True,MEDIUM,49,8,1,0,0,0.125,5.25,0
+What are the key differences between REST and GraphQL?,comparison,False,False,True,MEDIUM,54,9,1,0,0,0.0,5.11,1
+Explain how database indexing improves query performance.,explanation,False,False,True,MEDIUM,57,7,1,0,0,0.4286,7.29,0
+What are design patterns in software engineering? Give examples.,explanation,False,False,True,MEDIUM,64,9,2,0,0,0.0,6.22,1
+How does garbage collection work in Java?,explanation,False,False,True,MEDIUM,41,7,1,0,0,0.0,5.0,1
+Explain the concept of eventual consistency in distributed systems.,explanation,False,False,True,MEDIUM,67,9,1,0,0,0.2222,6.56,0
+Compare batch processing and stream processing.,comparison,False,False,True,MEDIUM,47,6,1,0,0,0.1667,7.0,0
+What are the main challenges in natural language understanding?,analysis,False,False,True,MEDIUM,63,9,1,0,0,0.1111,6.11,1
+Explain how OAuth 2.0 authorization flow works.,explanation,False,False,True,MEDIUM,47,7,2,0,0,0.1429,5.86,0
+What is the difference between precision and recall in ML?,explanation,False,False,True,MEDIUM,58,10,1,0,0,0.1,4.9,1
+How do vector databases work and when should you use them?,explanation,False,False,True,MEDIUM,58,11,1,0,0,0.1818,4.36,1
+Compare microservices and monolithic architectures and explain the trade-offs for a high-traffic financial platform.,analysis,False,False,True,HIGH,116,14,1,1,0,0.1429,7.36,0
+"Analyze the attached quarterly revenue CSV, identify seasonal trends, calculate YoY growth rates, and predict next quarter.",data_analysis,True,True,True,HIGH,123,17,1,1,0,0.0,6.29,0
+"Debug this Python code: def fib(n):
+    if n <= 1: return n
+    return fib(n-1) + fib(n-2)
+Why is it slow for n=40 and how would you optimize it?",debugging,False,True,True,HIGH,145,28,1,1,1,0.0,3.93,1
+Design a scalable real-time recommendation system for an e-commerce platform with 10 million daily active users.,design,False,False,True,HIGH,112,16,1,1,0,0.0625,6.06,0
+"Explain the mathematical foundations of backpropagation including the chain rule application, gradient flow, and vanishing gradient problem.",explanation,False,False,True,HIGH,140,17,1,0,0,0.1176,7.29,0
+"Compare all major cloud providers (AWS, GCP, Azure) for running a machine learning pipeline at scale, including cost estimates.",comparison,False,True,True,HIGH,127,19,1,0,0,0.0,5.74,0
+"Given the uploaded research papers, synthesize the key methodological differences between BERT, GPT-3, and T5 architectures.",synthesis,True,False,True,HIGH,124,16,1,1,0,0.0625,6.81,0
+"Implement a multi-threaded web scraper in Python with rate limiting, error handling, and automatic retry logic.",coding,False,True,True,HIGH,111,16,1,1,1,0.0625,6.0,0
+"Analyze this Python code for performance bottlenecks and security vulnerabilities, then provide an optimized version.",code_analysis,False,True,True,HIGH,117,15,1,0,1,0.0,6.87,0
+Design a database schema for a multi-tenant SaaS application supporting 1000 organizations with row-level security.,design,False,False,True,HIGH,115,15,1,1,0,0.1333,6.73,0
+"Explain how to implement a distributed transaction system using the Saga pattern, with failure recovery mechanisms.",explanation,False,False,True,HIGH,115,16,1,0,1,0.125,6.25,0
+Compare the performance characteristics of different sorting algorithms and derive their complexity proofs.,analysis,False,True,True,HIGH,107,13,1,0,0,0.0769,7.31,0
+"Given the uploaded financial report, calculate key financial ratios, identify risks, and provide investment recommendations.",financial_analysis,True,True,True,HIGH,124,15,1,1,0,0.0,7.33,0
+Design a fault-tolerant message queue system that guarantees exactly-once delivery at scale.,design,False,False,True,HIGH,92,12,1,1,0,0.0,6.75,0
+"Explain the theoretical foundations of reinforcement learning including Bellman equations, Q-learning, and policy gradients.",explanation,False,False,True,HIGH,124,14,1,1,0,0.1429,7.93,0
+"Analyze multiple uploaded documents and identify contradictions, common themes, and knowledge gaps.",synthesis,True,False,True,HIGH,99,12,1,0,0,0.0,7.33,0
+"Build a complete CI/CD pipeline design for a microservices application with automated testing, security scanning, and canary deployments.",design,False,False,True,HIGH,137,18,1,1,0,0.0,6.67,0
+"Implement and explain a custom neural network from scratch using only NumPy, including forward pass, backpropagation, and training loop.",coding,False,True,True,HIGH,136,19,1,0,1,0.1053,6.21,0
+"Given a dataset with 50 features, describe a complete feature selection, model selection, and hyperparameter tuning strategy.",analysis,True,True,True,HIGH,125,17,1,0,0,0.0,6.41,0
+"Analyze the trade-offs between consistency models (strong, causal, eventual) for a globally distributed database system.",analysis,False,False,True,HIGH,120,15,1,1,0,0.1333,7.07,0
+"Compare transformer architectures across domains: NLP, computer vision, and reinforcement learning, with mathematical justification.",analysis,False,False,True,HIGH,132,14,1,1,0,0.1429,8.5,0
+Design a comprehensive monitoring and observability stack for a production Kubernetes cluster.,design,False,False,True,HIGH,94,12,1,0,0,0.0833,6.92,0
+Explain zero-knowledge proofs and implement a simple example in Python.,explanation,False,True,True,HIGH,71,10,1,1,1,0.1,6.2,0
+"Analyze the uploaded codebase for architectural patterns, anti-patterns, and provide a refactoring plan.",code_analysis,True,True,True,HIGH,104,13,1,1,1,0.0,7.08,0
+"Given conflicting information across multiple documents, determine the most evidence-supported conclusion about climate impact.",synthesis,True,False,True,HIGH,127,14,1,1,0,0.0,8.14,0
+Design and implement a rate limiter that handles 1 million requests per second using Redis.,design,False,True,True,HIGH,91,15,1,0,1,0.0,5.13,0
+Prove why RSA encryption is secure and explain how a timing side-channel attack could compromise it.,analysis,False,False,True,HIGH,100,16,1,1,0,0.0625,5.31,0
+"Analyze historical stock data from the uploaded CSV, apply multiple technical indicators, and produce a trading signal.",financial_analysis,True,True,True,HIGH,119,17,1,0,0,0.0,6.06,0
+"Compare all Python async frameworks (asyncio, Trio, AnyIO) with benchmarks and use-case recommendations.",comparison,False,True,True,HIGH,104,13,1,1,0,0.0769,7.08,0
+"Explain and implement the RAFT consensus algorithm, handling leader election and log replication edge cases.",coding,False,True,True,HIGH,108,15,1,0,1,0.1333,6.27,0

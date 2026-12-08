@@ -1,0 +1,16 @@
+{
+  "best_model": "logistic_regression",
+  "val_macro_f1": 0.8889,
+  "cv_macro_f1_mean": 0.9717,
+  "cv_macro_f1_std": 0.0347,
+  "test_accuracy": 0.8889,
+  "test_macro_f1": 0.8889,
+  "class_names": [
+    "HIGH",
+    "LOW",
+    "MEDIUM"
+  ],
+  "train_size": 54,
+  "val_size": 18,
+  "test_size": 18
+}
